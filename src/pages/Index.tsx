@@ -1,13 +1,24 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import React from 'react';
+import { Web3Provider } from '@/contexts/Web3Context';
+import Header from '@/components/Header';
+import Hero from '@/components/Hero';
+import Dashboard from '@/components/Dashboard';
+import HowItWorks from '@/components/HowItWorks';
+import Footer from '@/components/Footer';
 
-const Index = () => {
+const Index: React.FC = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
+    <Web3Provider>
+      <div className="min-h-screen bg-background">
+        <Header />
+        <main>
+          <Hero />
+          <Dashboard />
+          <HowItWorks />
+        </main>
+        <Footer />
       </div>
-    </div>
+    </Web3Provider>
   );
 };
 
